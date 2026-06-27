@@ -252,6 +252,7 @@ AI 工具不会替代产品判断，但会显著改变资料整理、探索方�
 
 ## 常用工具
 
+- [AI Delivery Spec](https://github.com/franklinxkk/ai-delivery-spec) - 产品侧 SDD 交付框架：PRD、IA Skeleton、FRR 16节规格、AC-YAML、coding-agent 交付包。3 条工作路径（传统/AI原生/AI编码）。v4.9.2
 ### 文档与协作
 
 - [飞书](https://www.feishu.cn/)：文档、表格、项目协作、知识库。

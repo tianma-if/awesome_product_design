@@ -304,6 +304,7 @@ AI 工具不会替代产品判断，但会显著改变资料整理、探索方�
 
 - [ChatGPT](https://chatgpt.com/)：研究、写作、代码、数据分析、方案推演。
 - [Claude](https://claude.ai/)：长文档理解、方案讨论、写作。
+- [Maoxuan Product Agent](https://github.com/atdy/maoxuan-product-agent)：从《矛盾论》《实践论》完整推理结构蒸馏的开源中文产品决策 Agent Skill，用现代产品语言处理需求优先级、增长、数据和项目推进问题，支持 Codex、Claude Code 与 Cursor。
 - [Perplexity](https://www.perplexity.ai/)：带来源的搜索与资料整理。
 - [Figma AI](https://www.figma.com/ai/)：设计探索、原型和协作提效。
 - [v0](https://v0.dev/)：快速生成前端界面原型。
